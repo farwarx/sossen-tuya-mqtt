@@ -1,0 +1,18 @@
+[Unit]
+Description=Passerelle Sossen Micro-Onduleur Tuya vers MQTT
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+ExecStart=/usr/bin/python3 /opt/sossen-tuya-mqtt/sossen-gateway.py --server
+WorkingDirectory=/opt/sossen-tuya-mqtt
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=sossen-gateway
+
+[Install]
+WantedBy=multi-user.target

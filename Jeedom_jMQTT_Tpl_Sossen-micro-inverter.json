@@ -1,0 +1,435 @@
+{
+    "Sossen_micro-inverter": {
+        "name": "Sossen_micro-inverter",
+        "eqType_name": "jMQTT",
+        "isVisible": 0,
+        "isEnable": 0,
+        "configuration": {
+            "type": "eqpt",
+            "createtime": "2026-05-31 20:14:04",
+            "auto_add_cmd": "1",
+            "auto_add_topic": "%s/#",
+            "icone": "solar-panel",
+            "updatetime": "2026-05-31 20:28:56"
+        },
+        "category": {
+            "heating": "0",
+            "security": "0",
+            "energy": "1",
+            "light": "0",
+            "opening": "0",
+            "automatism": "0",
+            "multimedia": "0",
+            "default": "0"
+        },
+        "display": {
+            "backGraph::info": 0
+        },
+        "order": 0,
+        "status": {
+            "lastCommunication": "2026-05-22 22:37:18",
+            "timeout": 0,
+            "enableDatime": "2026-05-22 22:37:18"
+        },
+        "commands": [
+            {
+                "eqType": "jMQTT",
+                "name": "Grid_Current",
+                "order": 0,
+                "type": "info",
+                "subType": "string",
+                "isHistorized": "0",
+                "unite": "A",
+                "configuration": {
+                    "topic": "%s/Grid_Current"
+                },
+                "template": {
+                    "dashboard": "core::default",
+                    "mobile": "core::default"
+                },
+                "display": {
+                    "invertBinary": "0"
+                },
+                "isVisible": 1,
+                "alert": []
+            },
+            {
+                "eqType": "jMQTT",
+                "name": "Grid_Frequency",
+                "order": 0,
+                "type": "info",
+                "subType": "string",
+                "isHistorized": "0",
+                "unite": "Hz",
+                "configuration": {
+                    "topic": "%s/Grid_Frequency"
+                },
+                "template": {
+                    "dashboard": "core::default",
+                    "mobile": "core::default"
+                },
+                "display": {
+                    "invertBinary": "0"
+                },
+                "isVisible": 1,
+                "alert": []
+            },
+            {
+                "eqType": "jMQTT",
+                "name": "Grid_Power",
+                "order": 0,
+                "type": "info",
+                "subType": "string",
+                "isHistorized": "1",
+                "unite": "W",
+                "configuration": {
+                    "topic": "%s/Grid_Power"
+                },
+                "template": {
+                    "dashboard": "core::default",
+                    "mobile": "core::default"
+                },
+                "display": {
+                    "invertBinary": "0"
+                },
+                "isVisible": 1,
+                "alert": []
+            },
+            {
+                "eqType": "jMQTT",
+                "name": "Grid_Voltage",
+                "order": 0,
+                "type": "info",
+                "subType": "string",
+                "isHistorized": "0",
+                "unite": "V",
+                "configuration": {
+                    "topic": "%s/Grid_Voltage"
+                },
+                "template": {
+                    "dashboard": "core::default",
+                    "mobile": "core::default"
+                },
+                "display": {
+                    "invertBinary": "0"
+                },
+                "isVisible": 1,
+                "alert": []
+            },
+            {
+                "eqType": "jMQTT",
+                "name": "LWT",
+                "order": 0,
+                "type": "info",
+                "subType": "string",
+                "isHistorized": "0",
+                "configuration": {
+                    "topic": "%s/LWT"
+                },
+                "template": {
+                    "dashboard": "core::default",
+                    "mobile": "core::default"
+                },
+                "display": {
+                    "invertBinary": "0"
+                },
+                "isVisible": 1,
+                "alert": []
+            },
+            {
+                "eqType": "jMQTT",
+                "name": "PV1_Current",
+                "order": 0,
+                "type": "info",
+                "subType": "string",
+                "isHistorized": "0",
+                "unite": "A",
+                "configuration": {
+                    "topic": "%s/PV1_Current"
+                },
+                "template": {
+                    "dashboard": "core::default",
+                    "mobile": "core::default"
+                },
+                "display": {
+                    "invertBinary": "0"
+                },
+                "isVisible": 1,
+                "alert": []
+            },
+            {
+                "eqType": "jMQTT",
+                "name": "PV1_Power",
+                "order": 0,
+                "type": "info",
+                "subType": "string",
+                "isHistorized": "1",
+                "unite": "W",
+                "configuration": {
+                    "topic": "%s/PV1_Power"
+                },
+                "template": {
+                    "dashboard": "core::default",
+                    "mobile": "core::default"
+                },
+                "display": {
+                    "invertBinary": "0"
+                },
+                "isVisible": 1,
+                "alert": []
+            },
+            {
+                "eqType": "jMQTT",
+                "name": "PV1_Voltage",
+                "order": 0,
+                "type": "info",
+                "subType": "string",
+                "isHistorized": "0",
+                "unite": "V",
+                "configuration": {
+                    "topic": "%s/PV1_Voltage"
+                },
+                "template": {
+                    "dashboard": "core::default",
+                    "mobile": "core::default"
+                },
+                "display": {
+                    "invertBinary": "0"
+                },
+                "isVisible": 1,
+                "alert": []
+            },
+            {
+                "eqType": "jMQTT",
+                "name": "PV2_Current",
+                "order": 0,
+                "type": "info",
+                "subType": "string",
+                "isHistorized": "0",
+                "unite": "A",
+                "configuration": {
+                    "topic": "%s/PV2_Current"
+                },
+                "template": {
+                    "dashboard": "core::default",
+                    "mobile": "core::default"
+                },
+                "display": {
+                    "invertBinary": "0"
+                },
+                "isVisible": 1,
+                "alert": []
+            },
+            {
+                "eqType": "jMQTT",
+                "name": "PV2_Power",
+                "order": 0,
+                "type": "info",
+                "subType": "string",
+                "isHistorized": "1",
+                "unite": "W",
+                "configuration": {
+                    "topic": "%s/PV2_Power"
+                },
+                "template": {
+                    "dashboard": "core::default",
+                    "mobile": "core::default"
+                },
+                "display": {
+                    "invertBinary": "0"
+                },
+                "isVisible": 1,
+                "alert": []
+            },
+            {
+                "eqType": "jMQTT",
+                "name": "PV2_Voltage",
+                "order": 0,
+                "type": "info",
+                "subType": "string",
+                "isHistorized": "0",
+                "unite": "V",
+                "configuration": {
+                    "topic": "%s/PV2_Voltage"
+                },
+                "template": {
+                    "dashboard": "core::default",
+                    "mobile": "core::default"
+                },
+                "display": {
+                    "invertBinary": "0"
+                },
+                "isVisible": 1,
+                "alert": []
+            },
+            {
+                "eqType": "jMQTT",
+                "name": "PV3_Current",
+                "order": 0,
+                "type": "info",
+                "subType": "string",
+                "isHistorized": "0",
+                "unite": "A",
+                "configuration": {
+                    "topic": "%s/PV3_Current"
+                },
+                "template": {
+                    "dashboard": "core::default",
+                    "mobile": "core::default"
+                },
+                "display": {
+                    "invertBinary": "0"
+                },
+                "isVisible": 1,
+                "alert": []
+            },
+            {
+                "eqType": "jMQTT",
+                "name": "PV3_Power",
+                "order": 0,
+                "type": "info",
+                "subType": "string",
+                "isHistorized": "1",
+                "unite": "W",
+                "configuration": {
+                    "topic": "%s/PV3_Power"
+                },
+                "template": {
+                    "dashboard": "core::default",
+                    "mobile": "core::default"
+                },
+                "display": {
+                    "invertBinary": "0"
+                },
+                "isVisible": 1,
+                "alert": []
+            },
+            {
+                "eqType": "jMQTT",
+                "name": "PV3_Voltage",
+                "order": 0,
+                "type": "info",
+                "subType": "string",
+                "isHistorized": "0",
+                "unite": "V",
+                "configuration": {
+                    "topic": "%s/PV3_Voltage"
+                },
+                "template": {
+                    "dashboard": "core::default",
+                    "mobile": "core::default"
+                },
+                "display": {
+                    "invertBinary": "0"
+                },
+                "isVisible": 1,
+                "alert": []
+            },
+            {
+                "eqType": "jMQTT",
+                "name": "PV4_Current",
+                "order": 0,
+                "type": "info",
+                "subType": "string",
+                "isHistorized": "0",
+                "unite": "A",
+                "configuration": {
+                    "topic": "%s/PV4_Current"
+                },
+                "template": {
+                    "dashboard": "core::default",
+                    "mobile": "core::default"
+                },
+                "display": {
+                    "invertBinary": "0"
+                },
+                "isVisible": 1,
+                "alert": []
+            },
+            {
+                "eqType": "jMQTT",
+                "name": "PV4_Power",
+                "order": 0,
+                "type": "info",
+                "subType": "string",
+                "isHistorized": "1",
+                "unite": "W",
+                "configuration": {
+                    "topic": "%s/PV4_Power"
+                },
+                "template": {
+                    "dashboard": "core::default",
+                    "mobile": "core::default"
+                },
+                "display": {
+                    "invertBinary": "0"
+                },
+                "isVisible": 1,
+                "alert": []
+            },
+            {
+                "eqType": "jMQTT",
+                "name": "PV4_Voltage",
+                "order": 0,
+                "type": "info",
+                "subType": "string",
+                "isHistorized": "0",
+                "unite": "V",
+                "configuration": {
+                    "topic": "%s/PV4_Voltage"
+                },
+                "template": {
+                    "dashboard": "core::default",
+                    "mobile": "core::default"
+                },
+                "display": {
+                    "invertBinary": "0"
+                },
+                "isVisible": 1,
+                "alert": []
+            },
+            {
+                "eqType": "jMQTT",
+                "name": "Temperature",
+                "order": 0,
+                "type": "info",
+                "subType": "string",
+                "isHistorized": "0",
+                "unite": "°C",
+                "configuration": {
+                    "topic": "%s/Temperature"
+                },
+                "template": {
+                    "dashboard": "core::default",
+                    "mobile": "core::default"
+                },
+                "display": {
+                    "invertBinary": "0"
+                },
+                "isVisible": 1,
+                "alert": []
+            },
+            {
+                "eqType": "jMQTT",
+                "name": "Total_DC_Power",
+                "order": 0,
+                "type": "info",
+                "subType": "string",
+                "isHistorized": "1",
+                "unite": "W",
+                "configuration": {
+                    "topic": "%s/Total_DC_Power"
+                },
+                "template": {
+                    "dashboard": "core::default",
+                    "mobile": "core::default"
+                },
+                "display": {
+                    "invertBinary": "0"
+                },
+                "isVisible": 1,
+                "alert": []
+            }
+        ]
+    }
+}

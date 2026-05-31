@@ -1,0 +1,3 @@
+# Bibliothèques requises pour la passerelle Sossen-Tuya
+tinytuya>=1.14.0
+paho-mqtt>=2.0.0

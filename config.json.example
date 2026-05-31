@@ -1,0 +1,10 @@
+{
+  "DEVICE_ID": "VOTRE_DEVICE_ID_TUYA",
+  "IP_ONDULEUR": "192.168.X.X",
+  "LOCAL_KEY": "VOTRE_LOCAL_KEY_TUYA",
+  "MQTT_BROKER": "192.168.X.X",
+  "MQTT_PORT": 1883,
+  "MQTT_USER": "",
+  "MQTT_PASS": "",
+  "TOPIC_BASE": "tele/sossen_onduleur"
+}
